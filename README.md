@@ -2,6 +2,6 @@
 
 The launcher for Eman's games.
 
-1. Download [EmanWorld-Setup-0.3.1.exe](https://github.com/X-Eman/eman-world/raw/main/launcher/EmanWorld-Setup-0.3.1.exe) and open it.
+1. Download [EmanWorld-Setup-0.3.2.exe](https://github.com/X-Eman/eman-world/raw/main/launcher/EmanWorld-Setup-0.3.2.exe) and open it.
 2. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. The app is not signed.
 3. Pick a game and press **Install**.
