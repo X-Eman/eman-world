@@ -4,11 +4,12 @@
    "id": "bodycam",
    "title": "No Backup",
    "about": "A bodycam shooter for you and up to nine friends. Play the story together, or fight in team match, battle royale and free for all.",
-   "version": "0.4.2",
+   "version": "0.4.3",
    "date": "2026-12-22",
    "notes": [
-    "AI teammates run evenly instead of stuttering",
-    "Teammates move their mouths when they speak in the street"
+    "You can type or paste the room code again, in a bigger Join a friend box",
+    "If joining fails, the game says why",
+    "You and your friends need the same version, so update before you play together"
    ],
    "exe": "Eman World Game.exe",
    "image": "bodycam-d7201180.jpg",
@@ -27,13 +28,13 @@
    "packs": [
     {
      "name": "code",
-     "key": "a41750a69a89",
+     "key": "bb4ac4824cda",
      "files": [
-      "bodycam-code-a41750a69a89/pack.zip.001"
+      "bodycam-code-bb4ac4824cda/pack.zip.001"
      ],
-     "size": 488714,
-     "unpacked": 663934,
-     "sha512": "287bc08aadb43f51fc9806fb6024ceef18286bceafc718728b125b0b75b888ad88f015249f807afa5d26e4ddc87c038cda484f9e3fbb836829b5da57b2943724"
+     "size": 490796,
+     "unpacked": 667062,
+     "sha512": "22e9cfa982435ae110ac1007ca3d0eeadd5ea6d8b2ea65cc8ffb9840f17f80945d21396c313fce4ed645353495d3c23ffac16682783d6a7bbaeb497e4a913df6"
     },
     {
      "name": "light",
@@ -47,13 +48,13 @@
     },
     {
      "name": "pictures",
-     "key": "ca892ff18c6e",
+     "key": "52103c95a295",
      "files": [
-      "bodycam-pictures-ca892ff18c6e/pack.zip.001"
+      "bodycam-pictures-52103c95a295/pack.zip.001"
      ],
-     "size": 2177146,
+     "size": 2177149,
      "unpacked": 2207228,
-     "sha512": "a6e274465f5da42e5ff01ead08e18040e819d583d45c389b04ca4da4e06c3be0a2a8d62c21f8868825c4f0f9609b3a25a82a7e7a4b9c9838f77341ac5aec8031"
+     "sha512": "177547ebc1d27e4d3e1f20a5fc95b62d3d2bc474dbcef3ec78def4f2a3fbc060254c86c98d503151973ed1d6a74d03084c00e127f81225b9c4c7acdcb05a8983"
     },
     {
      "name": "models",
