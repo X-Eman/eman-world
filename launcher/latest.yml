@@ -1,7 +1,7 @@
-version: 0.3.3
+version: 0.4.0
 files:
-  - url: EmanWorld-Setup-0.3.3.exe
-    sha512: wngBVfUGICLrRVmCOiTxU7lNvngtFQcpsnBycdKB8LbOnrNPq8p4hxl7J1omHOxWoo3XhFovRZu4YPKdhwDnhg==
-path: EmanWorld-Setup-0.3.3.exe
-sha512: wngBVfUGICLrRVmCOiTxU7lNvngtFQcpsnBycdKB8LbOnrNPq8p4hxl7J1omHOxWoo3XhFovRZu4YPKdhwDnhg==
-releaseDate: '2026-12-22T17:00:43.052Z'
+  - url: EmanWorld-Setup-0.4.0.exe
+    sha512: gJEtu5QdCxdJ4cmeCr0gwePNpm0MwF2llgIM3OrOoGdYSyR80gAIiQDANfzRBYFQuEU4rgjDTOBKu0MXFLRFSw==
+path: EmanWorld-Setup-0.4.0.exe
+sha512: gJEtu5QdCxdJ4cmeCr0gwePNpm0MwF2llgIM3OrOoGdYSyR80gAIiQDANfzRBYFQuEU4rgjDTOBKu0MXFLRFSw==
+releaseDate: '2026-12-22T19:20:08.702Z'
