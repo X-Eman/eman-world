@@ -4,14 +4,14 @@
    "id": "bodycam",
    "title": "No Backup",
    "about": "A bodycam shooter for you and up to nine friends. Play the story together, or fight in team match, battle royale and free for all.",
-   "version": "0.2.2",
+   "version": "0.3.0",
    "date": "2026-12-22",
    "notes": [
-    "63 new realistic vehicles and props",
-    "The school, a new place in the open world",
-    "More detailed buildings, with ferns and logs in the forest",
-    "Clearer voices",
-    "Join friends with a room code, no account needed"
+    "The story, still being finished: an opening, voices and missions to play with your squad",
+    "New, more realistic soldiers",
+    "Five new guns",
+    "Two squads with a leader vote, and AI teammates",
+    "Sharper picture: at least full HD on real graphics cards"
    ],
    "exe": "Eman World Game.exe",
    "image": "bodycam-d7201180.jpg",
@@ -28,13 +28,13 @@
     "sha512": "dcf4822d436340096b6ebb781a18247a99a4becd00eeb0961d7043cd5c2a54b2fafaf0eef0fdd7ee2597fc7d367c3c20ffe2686bdb537ed06d89ad46eb771615"
    },
    "content": {
-    "version": "0.2.2",
+    "version": "0.3.0",
     "files": [
-     "bodycam-0.2.2/content.zip.001"
+     "bodycam-0.3.0/content.zip.001"
     ],
-    "size": 10653735,
-    "unpacked": 16798336,
-    "sha512": "9fc1723948ff07fb97277660f37bd4f53bb85af2fc75d48c74a6b12ab26c1cdc49018d63ea23283568875bfdaeca4b25a8b4e68496bfc069e6c6303390bb4f98"
+    "size": 32467032,
+    "unpacked": 54170576,
+    "sha512": "ccb96fa913da858b7ac529539c47707e4941b9cd0708e918f8481fce2be5bf5601efe8b701cd005bd7d8aa6842c4e23871cc9a55e83f6fc760cb0af9d6c9e39f"
    }
   }
  ]
