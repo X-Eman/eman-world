@@ -103,22 +103,23 @@
    "id": "last-bus-out",
    "title": "No Backup (Unreal)",
    "about": "Episode 1, rebuilt in Unreal Engine. You are in a small team sent to walk one family to the last bus out of a town that is being emptied. This early version has the opening and the first three chapters, for one player.",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "date": "2026-12-22",
    "exe": "LastBusOut.exe",
    "image": "last-bus-out-94890913.jpg",
    "notes": [
+    "Brings back the missing cars, bus, street lamps and shop shelves",
     "First Unreal version: the opening and chapters 1 to 3",
     "One player for now. There is no main menu yet: the story starts by itself",
     "Press Esc and then Q to leave",
     "Needs a graphics card with DirectX 12. More chapters are on the way"
    ],
    "files": {
-    "index": "last-bus-out-index/0.1.0-511455a2dea4.bin",
-    "sha256": "511455a2dea4d68641889f21562ed71f7772a084c0a2d5edaf08d7c32df484d9",
-    "bytes": 22980,
-    "size": 319431247,
-    "unpacked": 417301718
+    "index": "last-bus-out-index/0.1.1-a8986d679874.bin",
+    "sha256": "a8986d67987477a82c3d42812bec73b27ffd545998c33eeb0c5c44c399997675",
+    "bytes": 23569,
+    "size": 330212012,
+    "unpacked": 428146822
    }
   }
  ]
