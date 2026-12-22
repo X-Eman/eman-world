@@ -4,14 +4,13 @@
    "id": "bodycam",
    "title": "No Backup",
    "about": "A bodycam shooter for you and up to nine friends. Play the story together, or fight in team match, battle royale and free for all.",
-   "version": "0.4.0",
+   "version": "0.4.1",
    "date": "2026-12-22",
    "notes": [
-    "Episode 1 of the story, chapters 1 to 3. Later chapters come with the next updates",
-    "New characters, guns, places and voices",
-    "Open a room, send friends the code and meet in the lobby before you start",
-    "Lost your connection? Join with the same code and you carry on as the same player",
-    "New menus, sounds and movement"
+    "The opening scene now plays when you start the story",
+    "People sit still in the truck instead of shaking",
+    "Lips move when people talk",
+    "Lines that were skipped before are now heard"
    ],
    "exe": "Eman World Game.exe",
    "image": "bodycam-d7201180.jpg",
@@ -30,13 +29,13 @@
    "packs": [
     {
      "name": "code",
-     "key": "b11448170ee4",
+     "key": "3edab5d618a2",
      "files": [
-      "bodycam-code-b11448170ee4/pack.zip.001"
+      "bodycam-code-3edab5d618a2/pack.zip.001"
      ],
-     "size": 479971,
-     "unpacked": 652518,
-     "sha512": "b3b87acd7bd58415ed1585dcbfeecdcd85e703828f3a9c7c9d30425e1dceeb941917d75060d49e0aa6dd9879545d7f477566c818bddbc1446fcc0da9cf9a6ab9"
+     "size": 488397,
+     "unpacked": 663502,
+     "sha512": "7744b26aa0edbc49b831913130e5da3b2631c47c293523772b3195218bcc73e22d401118191108fb4f233152353678484c091087daac303cf56acedc7a4f730c"
     },
     {
      "name": "light",
@@ -50,23 +49,23 @@
     },
     {
      "name": "pictures",
-     "key": "960b90ce1bf4",
+     "key": "1217152297b6",
      "files": [
-      "bodycam-pictures-960b90ce1bf4/pack.zip.001"
+      "bodycam-pictures-1217152297b6/pack.zip.001"
      ],
      "size": 2177151,
      "unpacked": 2207228,
-     "sha512": "f39c398482c60383b616569bf05cf4e94ba5ce6ab4b2d5ba90bccb7d4067dc3d74b5487a3464aabb341b27f29fd21ceb4cdf68e57fa7ebdfcf57ac8ee2f601b5"
+     "sha512": "3b2d5491ee023b5ede2830d929578e5b351c0f56e93bc8a3ecead71b18f8975eeafb618b511e673eb808d2b31ccd84c80ac64b13e2cf668716501ce4fb2253cf"
     },
     {
      "name": "models",
-     "key": "ec3745fb42ed",
+     "key": "c53d2334428a",
      "files": [
-      "bodycam-models-ec3745fb42ed/pack.zip.001"
+      "bodycam-models-c53d2334428a/pack.zip.001"
      ],
-     "size": 14125204,
-     "unpacked": 20546488,
-     "sha512": "d7dcf14799dbc8c3271dfa54cb001545d35b7a5b2b1fed264d588c3df0e9d4190b9e8711a72b36c2963f532b481cbf217225ba9dde7a5ef5eeea86fe4c042694"
+     "size": 14125247,
+     "unpacked": 20546548,
+     "sha512": "30253694a0c8ff16151e50e266555516e32a83ae990a5d6599b493bbeae5a0058a0407ca5d697aa507f0f9c6741eba1d8be9c9b18eadfec89bb5d961ec461acd"
     },
     {
      "name": "people",
