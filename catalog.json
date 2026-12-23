@@ -3,26 +3,26 @@
   {
    "id": "display-only",
    "title": "Display Only",
-   "about": "A first-person horror escape for you and up to nine friends. You wake up around a table in a department store that closed years ago. Stay together and find a way out. This is a rough early version of Level 1. For players aged 18 and over.",
-   "version": "0.1.1",
+   "about": "A first-person horror escape for you and up to nine friends. You wake up around a table in a department store that closed years ago, and you are not alone in there. Stay together and find a way out. Level 1. For players aged 18 and over.",
+   "version": "0.2.0",
    "date": "2026-12-23",
    "exe": "DisplayOnly.exe",
    "image": "display-only-439f8598.jpg",
    "notes": [
-    "New sounds all round: quieter, closer and creepier",
-    "Ten different people to play as, each with their own jacket and badge",
-    "The dark rooms are properly dark, but you can still find your way",
-    "The picture quality setting now works. It used to stay on the heaviest level, so choose High, Medium or Low for a smoother game",
-    "A key press is no longer lost when you play with friends",
-    "Joining from another home may not work yet. That is still being set up",
-    "Coming next: something that hunts you"
+    "Something in the store now hunts you",
+    "You can be caught and you can die. If nobody is left, you all start again together",
+    "Darker, tenser rooms and many new sounds. Headphones are worth it",
+    "18+ gore, with a Less gore setting in the menu",
+    "Low graphics now looks as dark as High and runs much faster",
+    "Jacket sleeves no longer stick out from the arms at a distance",
+    "Joining from another home may not work yet. That is still being set up"
    ],
    "files": {
-    "index": "display-only-index/0.1.1-86a829cccc6d.bin",
-    "sha256": "86a829cccc6d554f8de0625f3790cc0d9d4a80d298bfa28329740397e8299e5f",
-    "bytes": 56582,
-    "size": 936147559,
-    "unpacked": 1070634004
+    "index": "display-only-index/0.2.0-86801956689d.bin",
+    "sha256": "86801956689d65af56f29c4a962c2952a96e9b9379ac47cd2ed0145c334f5b78",
+    "bytes": 56803,
+    "size": 950237225,
+    "unpacked": 1084912184
    }
   }
  ]
