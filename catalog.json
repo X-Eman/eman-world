@@ -4,24 +4,25 @@
    "id": "display-only",
    "title": "Display Only",
    "about": "A first-person horror escape for you and up to nine friends. You wake up around a table in a department store that closed years ago. Stay together and find a way out. This is a rough early version of Level 1. For players aged 18 and over.",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "date": "2026-12-23",
    "exe": "DisplayOnly.exe",
    "image": "display-only-439f8598.jpg",
    "notes": [
-    "First early version. Level 1 can be played from start to end",
-    "You can play alone, or host a room and give friends the code",
+    "New sounds all round: quieter, closer and creepier",
+    "Ten different people to play as, each with their own jacket and badge",
+    "The dark rooms are properly dark, but you can still find your way",
+    "The picture quality setting now works. It used to stay on the heaviest level, so choose High, Medium or Low for a smoother game",
+    "A key press is no longer lost when you play with friends",
     "Joining from another home may not work yet. That is still being set up",
-    "Windows may ask about network access when you host. That is what lets friends in",
-    "Still being worked on: darker lighting, sound, and some of the characters",
-    "Needs Windows 10 or 11 and a graphics card with DirectX 12. If it runs slowly, lower the quality in Settings"
+    "Coming next: something that hunts you"
    ],
    "files": {
-    "index": "display-only-index/0.1.0-452fabe715ea.bin",
-    "sha256": "452fabe715ea07551cf35abc7445116009d3db877d07c34e1c14c614261f4305",
-    "bytes": 56464,
-    "size": 933645363,
-    "unpacked": 1086516088
+    "index": "display-only-index/0.1.1-86a829cccc6d.bin",
+    "sha256": "86a829cccc6d554f8de0625f3790cc0d9d4a80d298bfa28329740397e8299e5f",
+    "bytes": 56582,
+    "size": 936147559,
+    "unpacked": 1070634004
    }
   }
  ]
