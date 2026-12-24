@@ -4,24 +4,25 @@
    "id": "display-only",
    "title": "Display Only",
    "about": "A first-person horror escape for you and up to nine friends. You wake up around a table in a department store that closed years ago, and you are not alone in there. Stay together and find a way out. Level 1. For players aged 18 and over.",
-   "version": "0.2.3",
+   "version": "0.2.4",
    "date": "2026-12-24",
    "exe": "DisplayOnly.exe",
    "image": "display-only-439f8598.jpg",
    "notes": [
-    "Being caught for good is longer and far more frightening, with sound and a song of its own",
-    "What hunts you walks better, looks right up close on every graphics setting and gets stuck far less",
-    "You always get a fair warning, also when it finds you a second time",
-    "Clearer goals in the cloakroom and at the lift, and the right thing is named when small things lie close together",
-    "More worn and detailed rooms",
+    "Your whole hand holds the torch now",
+    "Goals, prompts and hints are clearer and name the next step, with the keys you really use",
+    "The marker leads you to the door, not through the wall",
+    "The game picks the graphics level that fits your graphics card. You can still change it in the settings",
+    "What hunts you no longer stops and starts on a friend's screen",
+    "A friend standing right where you stand no longer blocks your view",
     "Joining from another home may not work yet. That is still being set up"
    ],
    "files": {
-    "index": "display-only-index/0.2.3-e26987f2360d.bin",
-    "sha256": "e26987f2360d4bf13a76f7b149c5bc7823392529fc450e79890d0d916ba0ad04",
-    "bytes": 57343,
-    "size": 962167454,
-    "unpacked": 1096797456
+    "index": "display-only-index/0.2.4-b516440dac5f.bin",
+    "sha256": "b516440dac5fef9f0e3afde447f2ee7913056f9c6e6c3af809a91618bb18dc0f",
+    "bytes": 57308,
+    "size": 962394884,
+    "unpacked": 1097033770
    }
   }
  ]
